@@ -1,0 +1,41 @@
+
+# TO-DO LIST MANAGEMENT SYSTEM
+
+## Project Description
+The To-Do List Management System is a backend application developed using Node.js and Express.js.
+
+It helps users manage daily activities by allowing them to create, view, update and delete tasks.
+
+## Technologies Used
+- Node.js
+- Express.js
+- JavaScript
+- JSON
+
+## Features
+1. Add new tasks.
+2. View all tasks.
+3. Update existing tasks.
+4. Delete tasks.
+5. Track completed tasks.
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /tasks | View all tasks |
+| POST | /tasks | Add a task |
+| PUT | /tasks/:id | Update a task |
+| DELETE | /tasks/:id | Delete a task |
+
+## Installation
+1. Install Node.js.
+2. Clone the repository.
+3. Run npm install.
+4. Run npm start.
+
+## Developer
+Pelumi
+
+## Conclusion
+This project demonstrates the use of Node.js and Express.js in building a simple task management backend system.
