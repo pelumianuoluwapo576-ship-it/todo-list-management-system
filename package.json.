@@ -1,0 +1,13 @@
+
+{
+  "name": "todo-list-management-system",
+  "version": "1.0.0",
+  "description": "A Node.js To-Do List Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
