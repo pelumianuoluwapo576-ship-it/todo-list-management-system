@@ -1,0 +1,77 @@
+
+# PROJECT REPORT
+
+## TITLE
+DESIGN AND IMPLEMENTATION OF A TO-DO LIST MANAGEMENT SYSTEM USING NODE.JS
+
+## CHAPTER ONE: INTRODUCTION
+
+### 1.1 Background
+A To-Do List Management System is an application designed to help users organize and manage their daily activities. It allows users to create, view, update and delete tasks.
+
+### 1.2 Aim and Objectives
+The aim of this project is to develop a simple backend To-Do List Management System using Node.js.
+
+The objectives are:
+- To create new tasks.
+- To display all available tasks.
+- To update existing tasks.
+- To delete unwanted tasks.
+- To track completed tasks.
+
+### 1.3 Scope of the Project
+The project focuses on the backend development of a task management application using Node.js and Express.js.
+
+## CHAPTER TWO: SYSTEM DESIGN
+
+### 2.1 Technologies Used
+- Node.js: JavaScript runtime environment.
+- Express.js: Backend web framework.
+- JavaScript: Programming language.
+- JSON: Data exchange format.
+
+### 2.2 System Features
+The system provides four major operations:
+1. Create tasks.
+2. Read tasks.
+3. Update tasks.
+4. Delete tasks.
+
+These operations are commonly known as CRUD operations.
+
+## CHAPTER THREE: IMPLEMENTATION
+
+### 3.1 Implementation
+The system was implemented using Node.js and Express.js.
+
+The application contains different API endpoints that allow users to manage their tasks.
+
+### 3.2 API Endpoints
+
+GET /tasks - Retrieves all tasks.
+
+POST /tasks - Creates a new task.
+
+PUT /tasks/:id - Updates an existing task.
+
+DELETE /tasks/:id - Deletes a task.
+
+### 3.3 System Operation
+The application receives HTTP requests and processes them using Express.js. Responses are returned in JSON format.
+
+Tasks are stored temporarily in an array while the server is running.
+
+## CHAPTER FOUR: CONCLUSION
+
+The To-Do List Management System demonstrates how backend applications can be developed using Node.js and Express.js.
+
+The project provides basic task management functions and demonstrates the implementation of CRUD operations.
+
+## RECOMMENDATION
+
+Future improvements may include database integration, user authentication and a frontend interface.
+
+## DEVELOPER
+Name: Pelumi
+
+Project: To-Do List Management System
